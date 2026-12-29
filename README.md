@@ -96,6 +96,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -169,6 +170,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -310,6 +312,7 @@
 | [0461-hamming-distance](https://github.com/amirpiib07/LeetCode-Solution/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/amirpiib07/LeetCode-Solution/tree/master/0476-number-complement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/amirpiib07/LeetCode-Solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -494,6 +497,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -531,4 +535,12 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/amirpiib07/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amirpiib07/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
